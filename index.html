@@ -615,7 +615,7 @@
 
     document.getElementById('entry-button').addEventListener('click', () => {
         const music = document.getElementById('background-music');
-        music.src = 'https://www.youtube.com/watch?v=QI8VrXkffcg&list=RDQI8VrXkffcg&start_radio=1';
+        music.src = './musica.mp3';
         music.load();
 
         music.play().catch(e => {
